@@ -691,6 +691,7 @@ export default function App() {
                 windGusts={weatherData.current.windGusts}
                 location={weatherData.location}
                 isDark={isDark}
+                hourly={weatherData.hourly}
               />
             </section>
 
